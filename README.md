@@ -1,4 +1,4 @@
-![Winds of Eternity Banner](IMG_3386.jpeg)
+![Winds of Eternity Banner](IMG_3969.jpeg) 
 
 Wissenschaftliche Registrierung: Meine Forschungsergebnisse zur Theory of Equivalent Coexistence (TEC inkl.der TCS) zum Opera Code und zu meinem Buch Winds of Eternity, sind offiziell verifiziert und auf meinem ORCID-Profil hinterlegt.
 
