@@ -15,6 +15,9 @@ Wissenschaftliche Registrierung: Meine Forschungsergebnisse zur Theory of Equiva
         alt="ORCID iD icon"/>
       https://orcid.org/0009-0002-6471-2931
     </a> 
+    
+https://sites.google.com/view/c-m-w-weichenrieder-/startseite
+
 
 ---
 
